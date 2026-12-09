@@ -1,0 +1,59 @@
+TITRE
+
+BookEngine — Réservation d’espaces à l’heure à Douala
+
+DESCRIPTION COMPLÈTE
+
+BookEngine est une application web de réservation de salles de réunion,
+d’espaces de coworking, de terrains sportifs et de lieux événementiels
+à Douala. Depuis le catalogue, un visiteur peut comparer les espaces
+selon leur type, leur capacité, leur tarif, leurs équipements et leurs
+disponibilités. La fiche d’un espace présente ses photos, ses horaires
+et les prochains créneaux libres.
+
+Le parcours permet de choisir un créneau exclusif d’une heure et de le
+bloquer pendant cinq minutes. Un visiteur peut se connecter ou créer
+un compte en conservant sa réservation provisoire. Après confirmation,
+il retrouve sa référence et son justificatif imprimable dans son
+historique. Il peut annuler gratuitement avant le début du créneau.
+Les tarifs s’affichent en FCFA et les horaires suivent le fuseau de
+Douala. L’application fonctionne en mode démonstration sans encaissement.
+
+L’espace gestionnaire permet d’administrer les espaces, les tarifs et
+les horaires, de fermer ou de rouvrir un créneau et de consulter les
+réservations, les statistiques d’occupation et le journal d’audit.
+Un laboratoire de concurrence utilise de vraies opérations PostgreSQL
+pour montrer ce qui se passe lorsque plusieurs clients demandent le
+même créneau. Le projet est conçu pour une démonstration locale.
+
+TECHNOLOGIES
+
+• Interface web — React 19, TypeScript, Vite, Tailwind CSS et CSS.
+• Navigation et données — React Router et TanStack Query.
+• Formulaires et composants — React Hook Form, Zod, Radix UI et Lucide.
+• Animations et graphiques — Motion et Recharts.
+• API — Python 3.13, Django 5.2 et Django REST Framework.
+• Base de données — PostgreSQL 16, via Psycopg 3.
+• Authentification — Sessions Django, rôles et protection CSRF.
+• Documentation de l’API — OpenAPI avec drf-spectacular.
+• Tests — pytest, Vitest, React Testing Library, Playwright et axe-core.
+
+FONCTIONNALITÉS CLÉS
+
+• Catalogue filtrable par type d’espace, date, horaire, capacité, prix
+  et équipements.
+• Fiches détaillées avec photos, tarifs, horaires et disponibilités.
+• Calendrier interactif avec créneaux d’une heure et distinction entre
+  disponibilités, blocages et réservations.
+• Blocage temporaire de cinq minutes avec compte à rebours fondé sur
+  l’échéance du serveur, conservé lors de la connexion.
+• Confirmation idempotente et contrôle des réservations concurrentes
+  par transactions et contraintes PostgreSQL.
+• Historique, annulation avant le début du créneau et justificatif
+  de réservation imprimable.
+• Gestion des ressources, des horaires et des réservations, avec
+  statistiques d’occupation et journal d’audit.
+• Laboratoire de concurrence avec tentatives simultanées, mesures
+  de latence et comparaison entre résultats attendus et observés.
+• Interface adaptée au mobile et au clavier, avec prise en charge
+  de la préférence de mouvement réduit.

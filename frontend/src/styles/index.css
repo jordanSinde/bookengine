@@ -1,0 +1,4 @@
+@import "tailwindcss";
+@import "./system.css";
+@import "./catalog.css";
+@import "./booking.css";
